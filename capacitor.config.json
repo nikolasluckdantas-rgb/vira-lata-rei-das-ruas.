@@ -1,0 +1,8 @@
+{
+  "appId": "br.com.viralata.oreidasruas",
+  "appName": "Vira-Lata - O Rei das Ruas",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}

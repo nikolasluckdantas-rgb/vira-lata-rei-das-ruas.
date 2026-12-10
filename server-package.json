@@ -1,0 +1,13 @@
+{
+  "name": "vira-lata-multiplayer-starter",
+  "version": "0.13.0",
+  "private": true,
+  "description": "Vira-Lata V13: atualização visual 3D, personagem articulado e animações",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
